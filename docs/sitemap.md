@@ -1,4 +1,4 @@
-<!-- abdullah fayyaz -->
+<!-- Furqan Raza -->
 # Con-Fused: sitemap aur content audit (Phase 1)
 
 Source: live site `https://con-fused.co.uk/` (read-only scrape, `scripts/fetch_content.py`) + public WP REST API.

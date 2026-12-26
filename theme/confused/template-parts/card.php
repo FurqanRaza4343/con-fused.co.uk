@@ -1,7 +1,7 @@
 <?php
 /**
  * Generic card for a post/page. Vars: $card_post (WP_Post), $kicker (string, optional), $cta (string)
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 $pid = $card_post->ID;

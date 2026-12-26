@@ -1,11 +1,11 @@
 <?php
 /**
  * Site header.
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 ?><!doctype html>
-<!-- abdullah fayyaz -->
+<!-- Furqan Raza -->
 <html <?php language_attributes(); ?> class="no-js">
 <head>
 <meta charset="<?php bloginfo('charset'); ?>">

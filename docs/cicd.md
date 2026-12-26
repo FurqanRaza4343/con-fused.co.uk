@@ -1,4 +1,4 @@
-<!-- abdullah fayyaz -->
+<!-- Furqan Raza -->
 # CI/CD: push karo, baaki khud ho
 
 Ab har baar `deploy-ftp.ps1` chalane ya FTP se files bhejne ki zarurat nahi. GitHub Actions (`.github/workflows/ci-cd.yml`) ye sab khud karta hai:
@@ -49,7 +49,7 @@ Galat deploy ho jaye to `git revert <commit>` + push: pipeline purani files wapa
 
 ## Developer ke liye rules (CI inhein check karta hai)
 - Theme ke top-level templates (`index.php`, `single*.php`, `templates/*.php`, `footer.php`...) WordPress ke global scope mein chalte hain. Aise variable naam jo WordPress ke globals hain (`$blog_id`, `$post`, `$more`, `$menu`, `$page`, `$wpdb`...) **kabhi assign na karein**: `cf_` prefix lagayein. Isi bug se multisite par `/blog/` ki saari images ka path `uploads/sites/547/...` ban raha tha (Blog page ki ID 547 `$blog_id` bhi ban gayi thi). `scripts/ci_checks.py` isay pakadta hai.
-- Har theme file mein `abdullah fayyaz` comment, aur `<meta name="author" content="abdullah fayyaz">` header mein.
+- Har theme file mein `Furqan Raza` comment, aur `<meta name="author" content="Furqan Raza">` header mein.
 - `style.css` ka `Version:` aur `functions.php` ka `CF_VERSION` ek hi hon. Deploy ke baad `…/wp-content/themes/confused/style.css` kholkar version dekh sakte hain ke naya code pahuncha ya nahi.
 - Koi password/key repo mein nahi. Secrets sirf GitHub Secrets mein.
 

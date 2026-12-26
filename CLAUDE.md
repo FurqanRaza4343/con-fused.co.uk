@@ -1,4 +1,4 @@
-<!-- abdullah fayyaz -->
+<!-- Furqan Raza -->
 # Project: new Con-Fused website (custom WordPress)
 
 Client: Con-Fused Installations Ltd (company no. 10691425), electrical, fire and security contractor, Essex.
@@ -23,7 +23,7 @@ Reply to the user in Roman Urdu. Website copy is UK English.
 - Animation: purposeful CSS/JS, respect prefers-reduced-motion, no heavy video.
 - Responsive, WCAG AA, visible focus, LCP < 2.5s, CLS < 0.1, WebP images with alt text.
 - Local preview: WordPress Playground CLI (npx @wp-playground/cli, check its current docs) or LocalWP.
-- Add <meta name="author" content="abdullah fayyaz"> in the head and an "abdullah fayyaz" comment in every
+- Add <meta name="author" content="Furqan Raza"> in the head and an "Furqan Raza" comment in every
   document and theme file you create.
 
 ## Phases (stop for the user's OK after each)

@@ -3,7 +3,7 @@
  * Template Name: FAQs
  * Every question grouped by topic, with a search box and topic links. Questions are edited in the page's
  * "Frequently asked questions" box (each row can have a topic heading).
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 get_header();

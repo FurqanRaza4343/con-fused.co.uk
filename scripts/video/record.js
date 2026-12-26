@@ -1,4 +1,4 @@
-// abdullah fayyaz
+// Furqan Raza
 // Films a walkthrough of the local Con-Fused preview and writes MP4 files (H.264, no audio).
 // No dependencies: system Chrome is driven over the DevTools protocol, frames are encoded by Chrome (WebCodecs), mux.js writes the MP4.
 //

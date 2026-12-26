@@ -1,7 +1,7 @@
 <?php
 /**
  * Con-Fused > Settings: contact details, home page text, integrations.
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 

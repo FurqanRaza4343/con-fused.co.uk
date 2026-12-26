@@ -1,4 +1,4 @@
-# abdullah fayyaz
+# Furqan Raza
 """Zip theme/confused into dist/confused-theme.zip, ready for Appearance > Themes > Add New > Upload.
 Usage: python scripts/package_theme.py   (rebuilds minified assets first if esbuild is available)"""
 import pathlib, shutil, subprocess, sys, zipfile

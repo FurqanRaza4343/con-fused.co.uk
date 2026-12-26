@@ -1,4 +1,4 @@
-/* abdullah fayyaz. Block editor preview styles (so wp-admin text looks like the site). */
+/* Furqan Raza. Block editor preview styles (so wp-admin text looks like the site). */
 @font-face{font-family:'Archivo Variable';src:url(../fonts/archivo-wdth.woff2) format('woff2');font-weight:500 900;font-stretch:100% 125%;font-display:swap}
 @font-face{font-family:'Source Sans 3 Variable';src:url(../fonts/source-sans-3.woff2) format('woff2');font-weight:200 900;font-display:swap}
 .editor-styles-wrapper{font:18px/1.6 'Source Sans 3 Variable',system-ui,sans-serif;color:#182234}

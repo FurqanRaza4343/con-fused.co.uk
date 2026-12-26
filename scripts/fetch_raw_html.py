@@ -1,4 +1,4 @@
-# abdullah fayyaz
+# Furqan Raza
 """Cache raw HTML (GET only) of every URL listed in content/*.md into a cache folder outside the project.
 Usage: python -I scripts/fetch_raw_html.py <content_dir> <cache_dir>
 Also caches a few REST API JSON files (post dates, shadowed eicr post)."""

@@ -1,7 +1,7 @@
 <?php
 /**
  * Enquiry form: server-side validation, spam traps, backup copy, email, GoHighLevel webhook.
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 

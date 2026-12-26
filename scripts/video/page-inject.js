@@ -1,4 +1,4 @@
-// abdullah fayyaz
+// Furqan Raza
 // Runs inside the page that is being filmed. Defines window.__vid: overlay for fades, caption pill, scroll + event helpers.
 (function () {
   'use strict';

@@ -1,7 +1,7 @@
 <?php
 /**
  * Default page (privacy policy and other plain pages).
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 get_header();

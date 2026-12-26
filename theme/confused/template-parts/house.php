@@ -1,7 +1,7 @@
 <?php
 /**
  * Breaker-board house illustration. Zones light up with the switches below (see main.js).
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 $on = $on ?? ['emergency'];

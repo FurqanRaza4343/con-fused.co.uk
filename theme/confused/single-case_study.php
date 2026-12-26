@@ -1,7 +1,7 @@
 <?php
 /**
  * Case study (commercial project).
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 get_header();

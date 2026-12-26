@@ -1,4 +1,4 @@
-<!-- abdullah fayyaz -->
+<!-- Furqan Raza -->
 # Client editing guide (wp-admin)
 
 | Kaam | Kahan |

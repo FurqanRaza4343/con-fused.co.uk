@@ -1,4 +1,4 @@
-// abdullah fayyaz
+// Furqan Raza
 // Tiny Chrome DevTools Protocol client with no dependencies (uses Node's built-in WebSocket and fetch).
 // Used by record.js to drive the system Chrome for the website walkthrough video.
 'use strict';

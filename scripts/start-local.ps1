@@ -1,4 +1,4 @@
-# abdullah fayyaz
+# Furqan Raza
 # Starts a local WordPress (WordPress Playground CLI) with the Con-Fused theme mounted and the starter content imported.
 #
 # Usage:

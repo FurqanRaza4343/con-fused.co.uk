@@ -1,7 +1,7 @@
 <?php
 /**
  * FAQ accordion section. Vars: faqs (array, default = this page's FAQs), title, intro, alt (bool), limit (int)
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 $faqs = $faqs ?? cf_faqs();

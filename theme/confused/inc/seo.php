@@ -1,7 +1,7 @@
 <?php
 /**
  * SEO: titles, descriptions, canonical, robots, Open Graph, JSON-LD, sitemap tidy-up.
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 

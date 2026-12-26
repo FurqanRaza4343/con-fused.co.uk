@@ -1,4 +1,4 @@
-# abdullah fayyaz
+# Furqan Raza
 # Note: GitHub Actions passes an unset variable as an empty string, so every environment default below uses `or`.
 """Incremental FTP deploy of the theme folder. Standard library only: runs the same on Windows and in GitHub Actions.
 

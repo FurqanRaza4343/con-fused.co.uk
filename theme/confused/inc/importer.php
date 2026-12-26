@@ -11,7 +11,7 @@
  *  - an "Remove duplicate images" tool cleans up copies left behind by older, interrupted imports.
  *
  * Run it from Con-Fused > Import starter content, with `wp confused import`, or cf_import_run().
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 
@@ -274,7 +274,7 @@ function cf_import_menus($force = false) {
     ], $force);
 }
 
-/** Service pages listed in the order a customer is most likely to look for them (menu_order). abdullah fayyaz */
+/** Service pages listed in the order a customer is most likely to look for them (menu_order). Furqan Raza */
 function cf_import_order() {
     $order = [
         'electrical/emergency-electrician', 'electrical/electrical-re-wiring', 'electrical/electrical-consumer-units',
@@ -291,7 +291,7 @@ function cf_import_order() {
     }
 }
 
-/** Remove the placeholder content WordPress installs (only while it is still untouched). abdullah fayyaz */
+/** Remove the placeholder content WordPress installs (only while it is still untouched). Furqan Raza */
 function cf_import_clean_defaults() {
     $hello = get_page_by_path('hello-world', OBJECT, 'post');
     if ($hello && strpos($hello->post_content, 'Welcome to') !== false) { wp_delete_post($hello->ID, true); }

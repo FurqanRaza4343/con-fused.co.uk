@@ -1,7 +1,7 @@
 <?php
 /**
  * Edit-screen boxes: "Page details" and "Search results". Plain custom fields, no plugin needed.
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 

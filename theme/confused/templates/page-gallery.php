@@ -2,7 +2,7 @@
 /**
  * Template Name: Gallery
  * Use the Gallery block in the editor; images open in a lightbox.
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 get_header();

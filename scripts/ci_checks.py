@@ -1,4 +1,4 @@
-# abdullah fayyaz
+# Furqan Raza
 """Fast static checks for the Con-Fused theme. Standard library only, so it runs on any machine and in CI.
 
     python scripts/ci_checks.py          # exit code 1 when something is wrong
@@ -7,7 +7,7 @@ What it protects against (each one has bitten this project or is a project rule)
   * data files that are not valid JSON, or media that points to a file that does not exist;
   * {{media:KEY}} tokens in the starter content that no media key answers to;
   * style.css and functions.php disagreeing about the theme version;
-  * the "abdullah fayyaz" author comment / meta tag rule from CLAUDE.md;
+  * the "Furqan Raza" author comment / meta tag rule from CLAUDE.md;
   * top-level templates overwriting a WordPress global. Templates run in the global scope, so
     `$blog_id = ...` silently changed the current blog on multisite and broke every image URL on /blog/;
   * secrets or passwords committed by accident;
@@ -99,12 +99,12 @@ for p in sorted(THEME.rglob("*")):
     if not p.is_file() or p.suffix not in SOURCE_EXT or ".min." in p.name or "data" in p.relative_to(THEME).parts:
         continue
     head = p.read_text(encoding="utf-8", errors="replace")
-    if "abdullah fayyaz" not in head:
-        err(f"{rel(p)}: missing the 'abdullah fayyaz' comment")
+    if "Furqan Raza" not in head:
+        err(f"{rel(p)}: missing the 'Furqan Raza' comment")
 header = (THEME / "header.php").read_text(encoding="utf-8", errors="replace")
 setup = (THEME / "inc" / "setup.php").read_text(encoding="utf-8", errors="replace")
-if 'name="author" content="abdullah fayyaz"' not in header + setup:
-    err('no <meta name="author" content="abdullah fayyaz"> found in header.php or inc/setup.php')
+if 'name="author" content="Furqan Raza"' not in header + setup:
+    err('no <meta name="author" content="Furqan Raza"> found in header.php or inc/setup.php')
 
 # 4. global-scope collisions in templates ------------------------------------------------------------
 # Templates (not inc/, not template-parts/, which run inside functions) share the global scope with WordPress.

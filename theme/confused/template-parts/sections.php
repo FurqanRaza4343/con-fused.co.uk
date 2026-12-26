@@ -1,7 +1,7 @@
 <?php
 /**
  * Small reusable sections, selected with $section. Usage: cf_part('sections', ['section' => 'landlord']);
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 

@@ -2,7 +2,7 @@
 /**
  * Template Name: Booking
  * Shows the booking calendar embed if one is set in Con-Fused > Settings, otherwise the enquiry form.
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 get_header();

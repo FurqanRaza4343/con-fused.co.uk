@@ -1,4 +1,4 @@
-/* abdullah fayyaz. Con-Fused theme script: nav, reveal, breaker board, skeletons, FAQ search, reviews loader, lightbox, cookie consent. No dependencies. */
+/* Furqan Raza. Con-Fused theme script: nav, reveal, breaker board, skeletons, FAQ search, reviews loader, lightbox, cookie consent. No dependencies. */
 (function () {
   'use strict';
   var doc = document, root = doc.documentElement;

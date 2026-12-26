@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# abdullah fayyaz
+# Furqan Raza
 """One-off data pass over theme/confused/data/content.json (idempotent, safe to re-run).
 
   1. Tidies FAQ questions (sentence case, doubled words) on every item that has `faqs`.

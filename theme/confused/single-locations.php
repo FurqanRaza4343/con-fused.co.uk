@@ -1,7 +1,7 @@
 <?php
 /**
  * Location page (CPT "locations"): electrician in one town, plus links to every service.
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 get_header();

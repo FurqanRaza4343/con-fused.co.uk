@@ -2,7 +2,7 @@
 /**
  * Template Name: Service area page
  * One service in one town. Links to the same service in other areas and other services in the same town.
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 get_header();

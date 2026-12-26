@@ -1,7 +1,7 @@
 <?php
 /**
  * Accessible nav walker: link + separate toggle button for sub menus.
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 

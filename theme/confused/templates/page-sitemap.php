@@ -1,7 +1,7 @@
 <?php
 /**
  * Template Name: HTML sitemap
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 get_header();

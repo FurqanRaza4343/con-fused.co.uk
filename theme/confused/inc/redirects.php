@@ -1,7 +1,7 @@
 <?php
 /**
  * 301 redirects from the old site (data/redirects.json). For more, use the free Redirection plugin.
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 

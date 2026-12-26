@@ -1,0 +1,634 @@
+{
+ "blog-choosing-electrician": {
+  "file": "blog-choosing-electrician.webp",
+  "alt": "Electrician in a navy company T-shirt turning a key switch on a fire alarm panel",
+  "title": "Engineer at a fire alarm panel",
+  "caption": "",
+  "width": 800,
+  "height": 600
+ },
+ "blog-energy-bills": {
+  "file": "blog-energy-bills.webp",
+  "alt": "Electrician on a stepladder working on a pendant light in a bright porch room",
+  "title": "Changing a light fitting",
+  "caption": "",
+  "width": 800,
+  "height": 600
+ },
+ "blog-registered-electrician": {
+  "file": "blog-registered-electrician.webp",
+  "alt": "Engineer in hi-vis and a hard hat working inside a large distribution board",
+  "title": "Engineer at a distribution board",
+  "caption": "",
+  "width": 800,
+  "height": 600
+ },
+ "business-park-cambridge": {
+  "file": "business-park-cambridge.webp",
+  "alt": "New business park with modern buildings and a freshly laid road",
+  "title": "New business park road",
+  "caption": "",
+  "width": 800,
+  "height": 600
+ },
+ "commercial": {
+  "file": "commercial.webp",
+  "alt": "Inside a large empty warehouse with a steel roof structure and a scissor lift",
+  "title": "Large commercial building",
+  "caption": "",
+  "width": 826,
+  "height": 600
+ },
+ "commercial-switchgear": {
+  "file": "commercial-switchgear.webp",
+  "alt": "Engineer in a hard hat and hi-vis wiring a large distribution board",
+  "title": "Engineer at switchgear",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "commercial-warehouse": {
+  "file": "commercial-warehouse.webp",
+  "alt": "Large new warehouse interior with scissor lifts on a concrete floor",
+  "title": "New warehouse interior",
+  "caption": "",
+  "width": 824,
+  "height": 600
+ },
+ "consumer-unit": {
+  "file": "consumer-unit.webp",
+  "alt": "New consumer unit with labelled circuit breakers fitted under a stair",
+  "title": "New consumer unit",
+  "caption": "",
+  "width": 1600,
+  "height": 1200
+ },
+ "consumer-unit-labelled": {
+  "file": "consumer-unit-labelled.webp",
+  "alt": "Consumer unit with a hand holding the lid, with the meter and cut-out below",
+  "title": "Consumer unit and meter",
+  "caption": "",
+  "width": 768,
+  "height": 1024
+ },
+ "domestic-electrical": {
+  "file": "domestic-electrical.webp",
+  "alt": "Open consumer unit with circuit breakers and cables being connected",
+  "title": "Consumer unit being wired",
+  "caption": "",
+  "width": 1600,
+  "height": 721
+ },
+ "eicr-kitchen": {
+  "file": "eicr-kitchen.webp",
+  "alt": "Engineer testing sockets in a domestic kitchen with a test instrument",
+  "title": "Testing in a kitchen",
+  "caption": "",
+  "width": 1400,
+  "height": 787
+ },
+ "eicr-socket-test": {
+  "file": "eicr-socket-test.webp",
+  "alt": "Engineer testing a socket outlet on a wall with a multifunction tester",
+  "title": "Testing a socket outlet",
+  "caption": "",
+  "width": 1400,
+  "height": 1400
+ },
+ "eicr-testing": {
+  "file": "eicr-testing.webp",
+  "alt": "Electrician reading a multifunction tester beside a consumer unit with test leads connected",
+  "title": "Reading a test instrument",
+  "caption": "",
+  "width": 800,
+  "height": 600
+ },
+ "electrical-alterations": {
+  "file": "electrical-alterations.webp",
+  "alt": "Hand fitting a cable into a white surface-mounted socket back box on a wall",
+  "title": "Wiring a socket back box",
+  "caption": "",
+  "width": 756,
+  "height": 600
+ },
+ "electricians-conduit": {
+  "file": "electricians-conduit.webp",
+  "alt": "Two electricians in hi-vis vests fixing metal conduit to a stud wall on a building site",
+  "title": "Engineers fitting conduit",
+  "caption": "",
+  "width": 826,
+  "height": 600
+ },
+ "emergency-callout-southend": {
+  "file": "emergency-callout-southend.webp",
+  "alt": "Electrician fitting blue cable trunking along a wall in a building being refurbished",
+  "title": "Electrician fitting trunking",
+  "caption": "",
+  "width": 800,
+  "height": 600
+ },
+ "emergency-electrician": {
+  "file": "emergency-electrician.webp",
+  "alt": "Electrician in a navy company T-shirt holding a screwdriver and a fitting beside a ceiling void",
+  "title": "Emergency electrician at work",
+  "caption": "",
+  "width": 826,
+  "height": 600
+ },
+ "emergency-lighting": {
+  "file": "emergency-lighting.webp",
+  "alt": "Illuminated green running-man emergency exit sign with an arrow",
+  "title": "Emergency exit sign",
+  "caption": "",
+  "width": 1600,
+  "height": 1067
+ },
+ "ev-bollard-install": {
+  "file": "ev-bollard-install.webp",
+  "alt": "Engineer in hi-vis and a hard hat wiring up an EV charging bollard on a paved area",
+  "title": "Fitting an EV charging bollard",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "ev-bollard-testing": {
+  "file": "ev-bollard-testing.webp",
+  "alt": "Engineer in hi-vis testing an open EV charging bollard with a handheld tester",
+  "title": "Testing an EV charging bollard",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "ev-charger": {
+  "file": "ev-charger.webp",
+  "alt": "Freestanding EV charging post on block paving beside a parking bay",
+  "title": "EV charging post",
+  "caption": "",
+  "width": 824,
+  "height": 600
+ },
+ "ev-charger-home": {
+  "file": "ev-charger-home.webp",
+  "alt": "Wall-mounted home EV charger fitted to a white rendered wall above brickwork",
+  "title": "Home EV charger",
+  "caption": "",
+  "width": 824,
+  "height": 600
+ },
+ "fire-alarm-engineer": {
+  "file": "fire-alarm-engineer.webp",
+  "alt": "Engineer working on the circuit board of an open fire alarm panel on a wall",
+  "title": "Engineer at a fire alarm panel",
+  "caption": "",
+  "width": 732,
+  "height": 1300
+ },
+ "fire-alarm-panel": {
+  "file": "fire-alarm-panel.webp",
+  "alt": "Fire alarm control panel with an indicator display and a red call point below",
+  "title": "Fire alarm control panel",
+  "caption": "",
+  "width": 976,
+  "height": 1300
+ },
+ "fire-alarm-testing": {
+  "file": "fire-alarm-testing.webp",
+  "alt": "Engineer using a pole to test a smoke detector fitted to a ceiling",
+  "title": "Testing a smoke detector",
+  "caption": "",
+  "width": 1280,
+  "height": 720
+ },
+ "fire-panel-battery": {
+  "file": "fire-panel-battery.webp",
+  "alt": "Hand holding red and green test leads against a fire alarm panel battery",
+  "title": "Testing a fire panel battery",
+  "caption": "",
+  "width": 800,
+  "height": 600
+ },
+ "fire-protection": {
+  "file": "fire-protection.webp",
+  "alt": "Engineer in a navy T-shirt handling a fire extinguisher at a table in a pub",
+  "title": "Servicing a fire extinguisher",
+  "caption": "",
+  "width": 756,
+  "height": 600
+ },
+ "fixed-wire-socket": {
+  "file": "fixed-wire-socket.webp",
+  "alt": "Engineer in a navy polo shirt testing a wall socket with a tester",
+  "title": "Testing a socket with a tester",
+  "caption": "",
+  "width": 1400,
+  "height": 1400
+ },
+ "fixed-wire-testing": {
+  "file": "fixed-wire-testing.webp",
+  "alt": "Engineer reaching up to test a ceiling light fitting with test leads",
+  "title": "Testing a ceiling light circuit",
+  "caption": "",
+  "width": 1400,
+  "height": 1400
+ },
+ "gallery-alterations-1": {
+  "file": "gallery-alterations-1.webp",
+  "alt": "Double socket fitted to a wall beside a radiator with floorboards lifted",
+  "title": "New socket beside a radiator",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "gallery-alterations-2": {
+  "file": "gallery-alterations-2.webp",
+  "alt": "Cable laid in a chase in a wall beside a window, with a floorboard lifted below",
+  "title": "Cable chased into a wall",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "gallery-alterations-3": {
+  "file": "gallery-alterations-3.webp",
+  "alt": "Engineer working beneath lifted floorboards beside a wall socket",
+  "title": "Working beneath the floor",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "gallery-alterations-4": {
+  "file": "gallery-alterations-4.webp",
+  "alt": "New wall socket and cable chase in a painted wall with the floor open below",
+  "title": "New wall socket in a chase",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "gallery-ev-1": {
+  "file": "gallery-ev-1.webp",
+  "alt": "Engineer in a hard hat and hi-vis wiring an open EV charging bollard",
+  "title": "Building an EV charging bollard",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "gallery-ev-2": {
+  "file": "gallery-ev-2.webp",
+  "alt": "Black wall-mounted EV charger on a white cladded wall",
+  "title": "Wall-mounted EV charger",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "gallery-ev-3": {
+  "file": "gallery-ev-3.webp",
+  "alt": "Finished EV charging post on block paving beside a building site",
+  "title": "Finished EV charging post",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "gallery-ev-4": {
+  "file": "gallery-ev-4.webp",
+  "alt": "Small black EV charger fitted to a bright red painted wall",
+  "title": "EV charger on a red wall",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "gallery-ev-5": {
+  "file": "gallery-ev-5.webp",
+  "alt": "Engineer in hi-vis testing an open EV charging bollard with a handheld tester",
+  "title": "Testing an EV charging bollard",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "gallery-extinguishers-1": {
+  "file": "gallery-extinguishers-1.webp",
+  "alt": "Water and carbon dioxide fire extinguishers on a red floor stand",
+  "title": "Water and CO2 extinguishers",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "gallery-extinguishers-2": {
+  "file": "gallery-extinguishers-2.webp",
+  "alt": "Foam and carbon dioxide fire extinguishers on a wall beside a door",
+  "title": "Extinguishers beside a doorway",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "gallery-extinguishers-3": {
+  "file": "gallery-extinguishers-3.webp",
+  "alt": "Engineer servicing a fire extinguisher on a table in a bar area",
+  "title": "Servicing an extinguisher in a bar",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "gallery-extinguishers-4": {
+  "file": "gallery-extinguishers-4.webp",
+  "alt": "Water fire extinguisher on a wooden floor with tools beside it",
+  "title": "Extinguisher being serviced",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "gallery-fire-alarm-1": {
+  "file": "gallery-fire-alarm-1.webp",
+  "alt": "Engineer in a navy T-shirt working on a fire alarm panel mounted on a wall",
+  "title": "Engineer at a fire alarm panel",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "gallery-fire-alarm-2": {
+  "file": "gallery-fire-alarm-2.webp",
+  "alt": "Cream fire alarm panel box with a Con-Fused sticker on the front",
+  "title": "Fire alarm panel with company sticker",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "gallery-fire-alarm-3": {
+  "file": "gallery-fire-alarm-3.webp",
+  "alt": "Fire alarm control panel with a call point and fire action notice below",
+  "title": "Fire alarm panel and fire action notice",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "gallery-fire-alarm-4": {
+  "file": "gallery-fire-alarm-4.webp",
+  "alt": "Engineer using a pole to test a smoke detector on a ceiling",
+  "title": "Testing a ceiling smoke detector",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "gallery-fire-alarm-5": {
+  "file": "gallery-fire-alarm-5.webp",
+  "alt": "Wall-mounted fire alarm panel with a red manual call point beneath it",
+  "title": "Fire alarm panel with call point",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "gallery-fire-alarm-6": {
+  "file": "gallery-fire-alarm-6.webp",
+  "alt": "Underside of a smoke detector base showing terminals and connected wires",
+  "title": "Detector base wiring",
+  "caption": "",
+  "width": 1200,
+  "height": 1599
+ },
+ "gallery-fire-alarm-7": {
+  "file": "gallery-fire-alarm-7.webp",
+  "alt": "Large black fire alarm panel with a display and indicator lamps above it",
+  "title": "Large fire alarm panel",
+  "caption": "",
+  "width": 1200,
+  "height": 1599
+ },
+ "gallery-wiring-1": {
+  "file": "gallery-wiring-1.webp",
+  "alt": "Engineer kneeling in the snow digging beside a car park trolley bay",
+  "title": "Working outdoors in the snow",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "gallery-wiring-2": {
+  "file": "gallery-wiring-2.webp",
+  "alt": "Engineer fitting a hand dryer to a wall above a basin in a washroom",
+  "title": "Fitting a hand dryer",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "gallery-wiring-3": {
+  "file": "gallery-wiring-3.webp",
+  "alt": "Engineer on a stepladder fitting a crystal chandelier in a hallway",
+  "title": "Hanging a chandelier",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "gallery-wiring-4": {
+  "file": "gallery-wiring-4.webp",
+  "alt": "Green pendant lights hanging in a bay-windowed sitting room",
+  "title": "Pendant lights in a sitting room",
+  "caption": "",
+  "width": 1600,
+  "height": 1200
+ },
+ "gallery-wiring-5": {
+  "file": "gallery-wiring-5.webp",
+  "alt": "Engineer on a stepladder replacing a pendant light under a pitched ceiling",
+  "title": "Replacing a pendant light",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "hero-vans": {
+  "file": "hero-vans.webp",
+  "alt": "Row of five silver work vans parked in a car park at dusk with an electricity pylon behind",
+  "title": "Con-Fused work vans",
+  "caption": "",
+  "width": 1024,
+  "height": 768
+ },
+ "hotel-faversham": {
+  "file": "hotel-faversham.webp",
+  "alt": "Hotel building with scaffolding and work vans parked outside",
+  "title": "Hotel with work vans",
+  "caption": "",
+  "width": 800,
+  "height": 600
+ },
+ "house-brentwood": {
+  "file": "house-brentwood.webp",
+  "alt": "Furnished living room with stored belongings before an electrical rewire",
+  "title": "Room before rewiring",
+  "caption": "",
+  "width": 1600,
+  "height": 720
+ },
+ "nail-bar-spitalfields": {
+  "file": "nail-bar-spitalfields.webp",
+  "alt": "Fitted shop interior with cable trunking running across the floor",
+  "title": "Nail bar fit-out",
+  "caption": "",
+  "width": 1400,
+  "height": 900
+ },
+ "office-commercial-road": {
+  "file": "office-commercial-road.webp",
+  "alt": "Empty office with a dark feature wall and boxes stacked on the floor",
+  "title": "Office being altered",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "pat-socket-test": {
+  "file": "pat-socket-test.webp",
+  "alt": "Engineer testing a wall socket with red and green test leads",
+  "title": "Testing a wall socket",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "pat-tester-hand": {
+  "file": "pat-tester-hand.webp",
+  "alt": "Hand pressing buttons on a portable appliance tester showing a pass result",
+  "title": "Portable appliance tester",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "pat-tester-pass": {
+  "file": "pat-tester-pass.webp",
+  "alt": "Portable appliance tester connected to a plug that has a pass label",
+  "title": "PAT tester with pass label",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "pat-testing": {
+  "file": "pat-testing.webp",
+  "alt": "Engineer in a navy company T-shirt testing a printer with a portable appliance tester",
+  "title": "Portable appliance test in an office",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "pie-shop-brentwood": {
+  "file": "pie-shop-brentwood.webp",
+  "alt": "Shop interior being fitted out with green wall tiles and bare floor",
+  "title": "Shop interior being fitted out",
+  "caption": "",
+  "width": 1200,
+  "height": 1599
+ },
+ "rewiring": {
+  "file": "rewiring.webp",
+  "alt": "Room stripped back to bare plaster with cables hanging from the ceiling ready for rewiring",
+  "title": "Room stripped back for rewiring",
+  "caption": "",
+  "width": 1600,
+  "height": 720
+ },
+ "rewiring-hallway": {
+  "file": "rewiring-hallway.webp",
+  "alt": "Hallway with stripped walls and a ladder during an electrical installation",
+  "title": "Hallway during an electrical installation",
+  "caption": "",
+  "width": 1600,
+  "height": 720
+ },
+ "rewiring-old-board": {
+  "file": "rewiring-old-board.webp",
+  "alt": "Open consumer unit with coloured cables disconnected during a rewire",
+  "title": "Old consumer unit with loose cables",
+  "caption": "",
+  "width": 1600,
+  "height": 721
+ },
+ "rewiring-site-worker": {
+  "file": "rewiring-site-worker.webp",
+  "alt": "Electrician walking through a brick-walled room carrying a drum of cable",
+  "title": "Electrician carrying a cable drum",
+  "caption": "",
+  "width": 1000,
+  "height": 667
+ },
+ "security": {
+  "file": "security.webp",
+  "alt": "Two white CCTV cameras mounted on a tiled wall corner",
+  "title": "CCTV cameras",
+  "caption": "",
+  "width": 1600,
+  "height": 1120
+ },
+ "switchboard": {
+  "file": "switchboard.webp",
+  "alt": "Large floor-standing electrical distribution board with rows of circuit breakers",
+  "title": "Large distribution board",
+  "caption": "",
+  "width": 1200,
+  "height": 1600
+ },
+ "team-vans": {
+  "file": "team-vans.webp",
+  "alt": "Four silver work vans parked on grass with engineers standing beside them",
+  "title": "Engineers with work vans",
+  "caption": "",
+  "width": 1520,
+  "height": 1013
+ },
+ "vans-holiday-park": {
+  "file": "vans-holiday-park.webp",
+  "alt": "Two Con-Fused branded vans parked beside chalets at a holiday park",
+  "title": "Con-Fused vans at a holiday park",
+  "caption": "",
+  "width": 800,
+  "height": 600
+ },
+ "logo": {
+  "file": "logo.svg",
+  "alt": "Con-Fused Installations Ltd",
+  "title": "Con-Fused logo",
+  "caption": "",
+  "width": 244,
+  "height": 105
+ },
+ "site-cable-labelling": {
+  "file": "site-cable-labelling.webp",
+  "alt": "Electrician labelling cable ends with a marker at a brick wall during a first-fix installation",
+  "title": "On site: labelling cables at first fix",
+  "caption": "",
+  "width": 960,
+  "height": 1280
+ },
+ "site-back-box-fixing": {
+  "file": "site-back-box-fixing.webp",
+  "alt": "Electrician fixing a back box to a blockwork wall while the cable drops are prepared",
+  "title": "On site: fixing a back box to blockwork",
+  "caption": "",
+  "width": 960,
+  "height": 1280
+ },
+ "site-cable-run-joists": {
+  "file": "site-cable-run-joists.webp",
+  "alt": "Electrician running cable along ceiling joists above a blockwork wall in an extension",
+  "title": "On site: running cable along ceiling joists",
+  "caption": "",
+  "width": 960,
+  "height": 1280
+ },
+ "site-extension-conduit": {
+  "file": "site-extension-conduit.webp",
+  "alt": "Electrician pulling conduit and cable across an extension with roof lights and bi-fold doors",
+  "title": "On site: conduit and cable in a new extension",
+  "caption": "",
+  "width": 960,
+  "height": 1280
+ },
+ "site-cable-pull-beam": {
+  "file": "site-cable-pull-beam.webp",
+  "alt": "Con-Fused engineer in a company T-shirt pulling cables above a steel beam in a brick-walled room",
+  "title": "On site: pulling cables above a steel beam",
+  "caption": "",
+  "width": 960,
+  "height": 1280
+ },
+ "niceic-logo": {
+  "file": "niceic-logo.webp",
+  "alt": "NICEIC approved contractor logo",
+  "title": "NICEIC logo",
+  "caption": "",
+  "width": 166,
+  "height": 80
+ }
+}

@@ -1,0 +1,9 @@
+# abdullah fayyaz (comment line: Redirection plugin import se pehle hata dein)
+old_path,new_path,code,reason,status
+/locations/electrician-leigh-on-sea-2/,/locations/electrician-leigh-on-sea/,301,100% identical duplicate page,proposed
+/electrical-installation-braintree/,/case_study/electrical-wiring-braintree/,301,blog post near-duplicate (76%) of case study,needs-ok
+/electrical-installation-cambridge/,/case_study/electrical-installation-cambridge/,301,blog post near-duplicate (77%) of case study,needs-ok
+/electrical-works-at-hotel-in-faversham/,/case_study/electrical-works-in-faversham/,301,blog post near-duplicate (78%) of case study,needs-ok
+/electrical-installation-isle-of-sheppey/,/case_study/electrical-installation/,301,blog post near-duplicate (71%) of case study,needs-ok
+/electrical-installation-tottenham/,/case_study/commercial-electrical-installation/,301,blog post near-duplicate (81%) of case study,needs-ok
+https://www.con-fused.co.uk/(.*),https://con-fused.co.uk/$1,301,single canonical host (www currently returns 200),proposed

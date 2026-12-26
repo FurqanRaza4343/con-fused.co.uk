@@ -1,0 +1,26 @@
+[
+ {
+  "from": "/locations/electrician-leigh-on-sea-2/",
+  "to": "/locations/electrician-leigh-on-sea/"
+ },
+ {
+  "from": "/electrical-installation-braintree/",
+  "to": "/case_study/electrical-wiring-braintree/"
+ },
+ {
+  "from": "/electrical-installation-cambridge/",
+  "to": "/case_study/electrical-installation-cambridge/"
+ },
+ {
+  "from": "/electrical-works-at-hotel-in-faversham/",
+  "to": "/case_study/electrical-works-in-faversham/"
+ },
+ {
+  "from": "/electrical-installation-isle-of-sheppey/",
+  "to": "/case_study/electrical-installation/"
+ },
+ {
+  "from": "/electrical-installation-tottenham/",
+  "to": "/case_study/commercial-electrical-installation/"
+ }
+]

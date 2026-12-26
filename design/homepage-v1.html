@@ -1,0 +1,247 @@
+<!doctype html>
+<!-- abdullah fayyaz -->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="abdullah fayyaz">
+<meta name="robots" content="noindex,nofollow">
+<title>Con-Fused | Electricians in Essex, London and Kent (design preview)</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/archivo@5/wdth.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/source-sans-3@5/index.css">
+<style>
+:root{--night:#182234;--night2:#22304a;--paper:#f6f7f9;--white:#fff;--volt:#f0d222;--alarm:#c92f26;--steel:#54607a;--line:#d9dee7}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:18px/1.55 'Source Sans 3 Variable',system-ui,sans-serif;color:var(--night);background:var(--paper)}
+h1,h2,h3,.brand{font-family:'Archivo Variable',system-ui,sans-serif;font-stretch:112%;line-height:1.08;letter-spacing:-.01em}
+h1{font-size:clamp(2.4rem,5.4vw,4.3rem);font-weight:800}
+h2{font-size:clamp(1.8rem,3.4vw,2.7rem);font-weight:750;margin-bottom:14px}
+h3{font-size:1.3rem;font-weight:700}
+a{color:inherit}
+.wrap{width:min(1140px,92%);margin:auto}
+:focus-visible{outline:3px solid var(--volt);outline-offset:3px;box-shadow:0 0 0 6px var(--night)}
+.btn{display:inline-block;padding:14px 22px;border-radius:6px;border:2px solid transparent;font-weight:700;text-decoration:none;cursor:pointer;font-size:1rem;font-family:inherit;transition:transform .15s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.volt{background:var(--volt);color:var(--night)}
+.ghost{border-color:currentColor}
+.alarm{background:var(--alarm);color:#fff}
+header{position:sticky;top:0;z-index:20;background:var(--white);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:24px;min-height:76px}
+.brand{font-size:1.5rem;font-weight:800;text-decoration:none}
+.brand img{height:46px;display:block}
+nav{margin-left:auto;display:flex;gap:22px}
+nav a{text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline;text-decoration-color:var(--volt);text-decoration-thickness:4px;text-underline-offset:6px}
+header .btn{padding:10px 16px}
+/* hero */
+.hero{background:var(--night);color:#fff;padding:56px 0 64px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:center}
+.hero p.lead{margin:20px 0 28px;max-width:34em;color:#c9d2e3;font-size:1.15rem}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.facts{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:28px;color:#c9d2e3;font-size:1rem}
+.facts li::before{content:"✓ ";color:var(--volt);font-weight:800}
+svg{display:block;width:100%;height:auto}
+.zone .lit{fill:#2c3a57;transition:fill .45s}
+.zone .glow{opacity:0;transition:opacity .45s}
+.zone.on .lit{fill:#ffe79a}
+.zone.on .glow{opacity:1}
+.zone .kit{stroke:#8592ad;fill:none;stroke-width:3;transition:stroke .45s}
+.zone.on .kit{stroke:var(--night)}
+.zone.out .kit{stroke:#8592ad}.zone.on.out .kit{stroke:var(--volt)}
+.wire{fill:none;stroke:var(--volt);stroke-width:3;stroke-dasharray:8 10;opacity:0;transition:opacity .4s}
+.wire.on{opacity:1;animation:flow .9s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-18}}
+/* breaker board */
+.board{grid-column:1/-1;background:#e9ecf1;color:var(--night);border-radius:10px;padding:18px;border-top:8px solid #c5ccd8}
+.boardhead{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.boardhead button{background:none;border:0;font:inherit;font-weight:700;text-decoration:underline;cursor:pointer}
+.breakers{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.breaker{background:#fff;border:1px solid var(--line);border-radius:6px;padding:12px 8px;font:inherit;font-size:.95rem;font-weight:700;line-height:1.2;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;color:inherit}
+.lever{width:26px;height:44px;border-radius:5px;background:var(--night2);position:relative}
+.lever::after{content:"";position:absolute;left:4px;right:4px;height:19px;border-radius:3px;background:#aab3c5;bottom:4px;transition:bottom .2s,background .2s}
+.breaker[aria-pressed=true] .lever::after{bottom:21px;background:var(--volt)}
+.detail{margin-top:14px;background:#fff;border-radius:6px;display:flex;overflow:hidden;min-height:150px}
+.detail div{padding:20px 22px;flex:1}
+.detail p{margin:6px 0 14px;max-width:60ch}
+.detail img{width:240px;object-fit:cover}
+section{padding:84px 0}
+.intro{max-width:44em;color:var(--steel);margin-bottom:36px}
+/* circuit schedule */
+.schedule{background:#fff;border:1px solid var(--line);border-radius:8px}
+details{border-bottom:1px solid var(--line)}details:last-child{border:0}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:20px 24px;font:700 1.15rem 'Archivo Variable',system-ui,sans-serif}
+summary::after{content:"+";font-size:1.6rem;line-height:1}
+details[open] summary::after{content:"–"}
+summary:hover{background:#fdf7d1}
+details p{padding:0 24px 22px;max-width:68ch;color:var(--steel)}
+.landlord{background:var(--volt)}
+.landlord .wrap{display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:center}
+.five{font:800 clamp(8rem,18vw,14rem)/.85 'Archivo Variable',system-ui,sans-serif}
+.landlord p{max-width:40em;margin-bottom:22px}
+.landlord .btn{background:var(--night);color:#fff}
+/* steps */
+.steps{list-style:none;counter-reset:s;position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.steps::before,.steps::after{content:"";position:absolute;top:21px;left:0;height:4px;background:var(--line);width:100%}
+.steps::after{background:var(--volt);width:0;transition:width 1.8s ease}
+.steps.go::after{width:100%}
+.steps li{counter-increment:s;position:relative;z-index:1}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--night);color:#fff;font-weight:800;margin-bottom:16px}
+.projects{background:var(--night);color:#fff}
+.projects article{display:grid;grid-template-columns:240px 1fr;gap:24px;padding:26px 0;border-top:1px solid #3b4a68}
+.projects p{color:#c9d2e3;max-width:56ch}
+.towns{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+.towns li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-weight:600}
+.quote{background:#fff}
+.quote .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:56px}
+.quote .big{display:block;font:800 clamp(1.8rem,3vw,2.5rem) 'Archivo Variable',system-ui,sans-serif;margin:14px 0}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:5px;font-weight:600;font-size:1rem}
+input,select,textarea{font:inherit;padding:11px 12px;border:1px solid #aab3c5;border-radius:6px;width:100%}
+.full{grid-column:1/-1}
+#sent{font-weight:700}
+footer{background:var(--night);color:#c9d2e3;padding:44px 0 100px;font-size:1rem}
+.mobilebar{display:none}
+.wm{display:none}
+@media(max-width:900px){
+ nav,header .btn{display:none}
+ .hero .wrap,.landlord .wrap,.quote .wrap{grid-template-columns:1fr;gap:28px}
+ .breakers{grid-template-columns:repeat(3,1fr)}
+ .projects article{grid-template-columns:1fr}.detail{flex-direction:column}.detail img{width:100%;height:190px}
+ .steps{grid-template-columns:1fr}.steps::before,.steps::after{display:none}
+ .mobilebar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;bottom:0;left:0;right:0;z-index:30;background:#fff;padding:10px;border-top:1px solid var(--line)}
+ .mobilebar .btn{text-align:center}
+}
+@media(max-width:520px){form{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="brand" href="#top"><img src="https://con-fused.co.uk/wp-content/uploads/Con-fused-logo-1.svg" alt="Con-Fused" onerror="this.replaceWith('Con-Fused')"></a>
+ <nav aria-label="Main"><a href="#services">Services</a><a href="#landlords">Landlords</a><a href="#projects">Projects</a><a href="#areas">Areas</a><a href="#quote">Contact</a></nav>
+ <a class="btn alarm" data-tel href="#">Emergency call-out</a>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+ <div>
+  <h1>Electricians for Essex, London and Kent. Day or night.</h1>
+  <p class="lead">Domestic and commercial electrical, fire and security work by our own directly employed engineers.</p>
+  <div class="actions"><a class="btn volt" href="#quote">Get a free quote</a><a class="btn ghost" data-tel href="#">Call <span data-num></span></a></div>
+  <ul class="facts"><li>24/7 call-outs</li><li>NICEIC approved</li><li>Fully insured</li><li>12-month warranty on parts and labour</li></ul>
+ </div>
+
+ <svg viewBox="0 0 560 420" role="img" aria-label="A house whose rooms light up as you switch services on">
+  <path d="M40 160 L280 30 L520 160" fill="none" stroke="#8592ad" stroke-width="10" stroke-linejoin="round"/>
+  <rect x="70" y="160" width="420" height="220" fill="#22304a" stroke="#8592ad" stroke-width="4"/>
+  <path d="M0 382H560" stroke="#8592ad" stroke-width="4"/>
+  <!-- fire and security: loft -->
+  <g class="zone" data-z="fire"><path class="lit" d="M130 148 L280 66 L430 148Z"/><circle class="kit" cx="280" cy="116" r="17"/><circle class="kit" cx="280" cy="116" r="6"/></g>
+  <!-- EICR: upstairs left -->
+  <g class="zone" data-z="eicr"><rect class="lit" x="84" y="174" width="192" height="94"/><path class="kit" d="M150 190h60v62h-60zM162 222l12 12 26-28"/></g>
+  <!-- rewiring: upstairs right -->
+  <g class="zone" data-z="rewire"><rect class="lit" x="284" y="174" width="192" height="94"/><path class="kit" d="M380 174v30m-22 24l22-24 22 24zM300 252c40-34 70 20 110-6s40 6 56 0"/></g>
+  <!-- consumer unit: downstairs left -->
+  <g class="zone" data-z="board"><rect class="lit" x="84" y="276" width="192" height="92"/><path class="kit" d="M130 296h100v54h-100zM146 308v24m18-24v24m18-24v24m18-24v24m16-24v24"/></g>
+  <!-- emergency: door -->
+  <g class="zone" data-z="emergency"><rect class="lit" x="296" y="286" width="62" height="94"/><circle class="kit" cx="346" cy="336" r="3"/><circle class="glow" cx="327" cy="276" r="7" fill="#ff5a4e"/></g>
+  <!-- EV -->
+  <g class="zone out" data-z="ev"><rect class="lit" x="376" y="286" width="100" height="92"/><path class="kit" d="M502 296h32v46h-32zM518 306l-7 15h11l-7 14M502 332c-30 0-10 34-48 30"/><path class="kit" d="M386 362v-16l14-22h50l16 22v16zM398 362v10m56-10v10"/></g>
+  <path class="wire" data-w="fire" d="M180 322 L80 322 L80 166 L280 166 L280 134"/>
+  <path class="wire" data-w="eicr" d="M180 296 L180 252"/>
+  <path class="wire" data-w="rewire" d="M230 296 L280 272 L380 272 L380 250"/>
+  <path class="wire" data-w="emergency" d="M230 322 L296 322"/>
+  <path class="wire" data-w="ev" d="M230 344 L300 396 L500 396 L518 342"/>
+  <path class="wire" data-w="board" d="M0 340 L130 322"/>
+ </svg>
+
+ <div class="board">
+  <div class="boardhead"><h3>What do you need? Flip a switch.</h3><button type="button" id="all">Switch everything on</button></div>
+  <div class="breakers" id="breakers"></div>
+  <div class="detail" aria-live="polite"><div><h3 id="dt"></h3><p id="dp"></p><a class="btn volt" href="#quote" id="da"></a></div><img id="di" alt="" onerror="this.style.display='none'"></div>
+ </div>
+</div></div>
+
+<section id="services"><div class="wrap">
+ <h2>Everything on the circuit schedule</h2>
+ <p class="intro">Open a line to see what is covered.</p>
+ <div class="schedule" id="schedule"></div>
+</div></section>
+
+<section class="landlord" id="landlords"><div class="wrap">
+ <div class="five" aria-hidden="true">5</div>
+ <div><h2>Landlords: your rental needs an EICR at least every 5 years</h2>
+ <p>In England, the fixed wiring in rented homes must be inspected and tested by a qualified person, and tenants must be given a copy of the report. We carry out the inspection and can quote for any remedial work it finds.</p>
+ <a class="btn" href="#quote">Book an EICR</a></div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>From first call to finished job</h2>
+ <p class="intro">A fixed rate, agreed before we start.</p>
+ <ol class="steps" id="steps">
+  <li><h3>Tell us the problem</h3><p>Call at any hour or send the form.</p></li>
+  <li><h3>Get your quote</h3><p>Free, with no obligation.</p></li>
+  <li><h3>We do the work</h3><p>Phased payments are available on larger jobs.</p></li>
+  <li><h3>You stay covered</h3><p>Paperwork for the job, plus a 12-month warranty.</p></li>
+ </ol>
+</div></section>
+
+<section class="projects" id="projects"><div class="wrap">
+ <h2>Recent commercial work</h2>
+ <article><h3>Braintree</h3><p>Electrical wiring for a new building for British Offsite.</p></article>
+ <article><h3>Isle of Sheppey</h3><p>Seven weeks on site at a holiday village, upgrading 300 digital meters.</p></article>
+ <article><h3>Tottenham, London</h3><p>Electrical installation across four industrial units at SEGRO Park.</p></article>
+</div></section>
+
+<section id="areas"><div class="wrap">
+ <h2>Where we work</h2>
+ <p class="intro">Based in Essex, covering Essex, London and Kent.</p>
+ <ul class="towns" id="towns"></ul>
+</div></section>
+
+<section class="quote" id="quote"><div class="wrap">
+ <div><h2>Get a free quote</h2><p>Urgent? Do not wait for a reply, ring us.</p><a class="big" data-tel href="#"><span data-num></span></a><p><a href="mailto:info@con-fused.co.uk">info@con-fused.co.uk</a></p></div>
+ <form id="form">
+  <label>Name<input required autocomplete="name"></label>
+  <label>Phone<input required type="tel" autocomplete="tel"></label>
+  <label>Email<input required type="email" autocomplete="email"></label>
+  <label>Service<select id="svc"></select></label>
+  <label class="full">What is going on?<textarea rows="4"></textarea></label>
+  <div class="full"><button class="btn volt">Send enquiry</button></div>
+  <p class="full" id="sent" role="status"></p>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">Con-Fused Installations Ltd. Registered number 10691425. Design preview, not the live website.</div></footer>
+<div class="mobilebar"><a class="btn alarm" data-tel href="#">Call now</a><a class="btn volt" href="#quote">Free quote</a></div>
+<span class="wm" aria-hidden="true">abdullah fayyaz</span>
+
+<script>
+const PHONE='0808 253 0071'; // confirm with client (call tracking may swap numbers)
+document.querySelectorAll('[data-tel]').forEach(a=>a.href='tel:'+PHONE.replace(/ /g,''));
+document.querySelectorAll('[data-num]').forEach(s=>s.textContent=PHONE);
+const U='https://con-fused.co.uk/wp-content/uploads/';
+const B=[
+ ['emergency','Emergency call-out','Power out, burning smell or a board that keeps tripping? Our emergency electricians are on call 24/7.','Ask for a call-out','emergency-electricians-2.jpg'],
+ ['rewire','Rewiring','Full or partial rewires. We check what you have first and tell you what actually needs replacing.','Quote my rewire','electrical-rewiring.jpg'],
+ ['board','Fuse board','Swap an old fuse box for a modern consumer unit with RCD protection, to current wiring regulations.','Upgrade my board','electrical-alterations-3.jpg'],
+ ['eicr','EICR testing','Condition reports for landlords, homeowners and businesses, including fixed wire testing.','Book an EICR','fixed-wire-testing-5.jpg'],
+ ['ev','EV charger','A home or workplace charge point, so you are not hunting for one.','Quote my charger',''],
+ ['fire','Fire and security','Fire protection, emergency lighting and security systems, designed and installed.','Talk about protection','commercial-electricians-4.jpg']];
+const $=id=>document.getElementById(id), lit=new Set();
+function show(b){$('dt').textContent=b[1];$('dp').textContent=b[2];$('da').textContent=b[3];const i=$('di');if(b[4]){i.style.display='';i.src=U+b[4]}else i.style.display='none';$('svc').value=b[1]}
+function set(k,on){on?lit.add(k):lit.delete(k);document.querySelector(`[data-z=${k}]`).classList.toggle('on',on);document.querySelector(`[data-w=${k}]`).classList.toggle('on',on);document.querySelector(`[data-b=${k}]`).setAttribute('aria-pressed',on)}
+B.forEach(b=>{const e=document.createElement('button');e.type='button';e.className='breaker';e.dataset.b=b[0];e.setAttribute('aria-pressed','false');e.innerHTML='<span class="lever"></span>'+b[1];
+ e.onclick=()=>{const on=!lit.has(b[0]);set(b[0],on);if(on)show(b)};$('breakers').append(e);$('svc').add(new Option(b[1]))});
+$('all').onclick=()=>{const on=lit.size<B.length;B.forEach((b,i)=>setTimeout(()=>set(b[0],on),i*120));$('all').textContent=on?'Switch everything off':'Switch everything on'};
+set('emergency',true);show(B[0]);
+[['Emergency electricians','Round-the-clock call-outs for urgent faults.'],['Commercial electricians','New builds, refurbishments and maintenance for businesses.'],['Electrical rewiring','Full and partial rewires for homes and business premises.'],['Electrical alterations and wire replacements','Extra circuits, sockets, lighting and replacement of damaged or dated wiring.'],['Consumer units','New and replacement fuse boards.'],['Fixed wire testing and safety inspections','EICRs and landlord electrical safety certificates.'],['PAT testing','Portable appliance testing for workplaces and rental properties.'],['EV chargers','Charge point installation.'],['Fire protection, emergency lighting and security','Design, installation and testing.']]
+.forEach(([t,p])=>$('schedule').insertAdjacentHTML('beforeend',`<details><summary>${t}</summary><p>${p} <a href="#quote">Get a quote</a></p></details>`));
+['Barking','Basildon','Benfleet','Billericay','Braintree','Brentwood','Bromley','Chelmsford','Colchester','Dagenham','Ilford','Leigh-on-Sea','Romford','Southend'].forEach(t=>$('towns').insertAdjacentHTML('beforeend',`<li>${t}</li>`));
+$('form').onsubmit=e=>{e.preventDefault();$('sent').textContent='Preview only: nothing was sent. On the live site this goes into your CRM.'};
+new IntersectionObserver(([x],o)=>{if(x.isIntersecting){$('steps').classList.add('go');o.disconnect()}},{threshold:.4}).observe($('steps'));
+</script>
+</body>
+</html>

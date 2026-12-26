@@ -1,0 +1,16 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": { "title": "Con-Fused local preview", "author": "abdullah fayyaz", "description": "Activates the Con-Fused theme, imports the starter content and discourages search engines." },
+  "landingPage": "/",
+  "preferredVersions": { "php": "8.3", "wp": "latest" },
+  "features": { "networking": false },
+  "steps": [
+    { "step": "login", "username": "admin" },
+    { "step": "activateTheme", "themeFolderName": "confused" },
+    { "step": "setSiteOptions", "options": { "blog_public": "0", "blogname": "Con-Fused", "WPLANG": "en_GB" } },
+    {
+      "step": "runPHP",
+      "code": "<?php require_once '/wordpress/wp-load.php'; $log = cf_import_run(); file_put_contents('/wordpress/wp-content/cf-import.log', implode(\"\\n\", $log));"
+    }
+  ]
+}

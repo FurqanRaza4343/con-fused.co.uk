@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# abdullah fayyaz
+# Furqan Raza
 # Minifies the theme CSS and JS with esbuild (downloaded on demand by npx). Run from anywhere:  bash scripts/build_assets.sh
 # The theme loads main.min.css / main.min.js when they exist, otherwise the readable source files.
 set -euo pipefail

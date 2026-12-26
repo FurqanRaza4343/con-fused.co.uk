@@ -1,7 +1,7 @@
 <?php
 /**
  * Template Name: Thank you
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 get_header();

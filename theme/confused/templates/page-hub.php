@@ -2,7 +2,7 @@
 /**
  * Template Name: Service hub
  * Landing page that lists its child pages as cards (Electrical, Fire and Security, Commercial work).
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 get_header();
@@ -37,6 +37,19 @@ while (have_posts()) : the_post();
                 <div class="cards">
                     <?php foreach ($cases as $c) { cf_part('card', ['card_post' => $c, 'kicker' => cf_meta($c->ID, 'place'), 'cta' => 'See the project']); } ?>
                 </div>
+            </div>
+        </section>
+    <?php endif;
+    $related = cf_related_services(get_post());
+    if ($related) : ?>
+        <section class="pad" aria-labelledby="related-h">
+            <div class="wrap">
+                <h2 id="related-h">Related services</h2>
+                <ul class="chips">
+                    <?php foreach ($related as $r) : ?>
+                        <li><a href="<?php echo esc_url(get_permalink($r)); ?>"><?php echo esc_html(get_the_title($r)); ?></a></li>
+                    <?php endforeach; ?>
+                </ul>
             </div>
         </section>
     <?php endif;

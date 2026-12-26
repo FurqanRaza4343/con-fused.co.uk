@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# abdullah fayyaz
+# Furqan Raza
 """Turn the flat "FAQs" blocks in theme/confused/data/content.json into a structured `faqs` list.
 
 Before: <h2>Frequently Asked Questions</h2><h3>Question</h3><p>Answer</p> ... inside `content`.

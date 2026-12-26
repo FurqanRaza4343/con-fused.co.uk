@@ -1,4 +1,5 @@
 # abdullah fayyaz
+# Note: GitHub Actions passes an unset variable as an empty string, so every environment default below uses `or`.
 """Incremental FTP deploy of the theme folder. Standard library only: runs the same on Windows and in GitHub Actions.
 
     set FTP_PASS=...            (the password is read from the environment, never from the command line or a file)
@@ -231,12 +232,12 @@ class Remote:
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     root = pathlib.Path(__file__).resolve().parent.parent
-    ap.add_argument("--host", default=os.environ.get("FTP_HOST"))
-    ap.add_argument("--user", default=os.environ.get("FTP_USER"))
-    ap.add_argument("--port", type=int, default=int(os.environ.get("FTP_PORT", "21")))
+    ap.add_argument("--host", default=os.environ.get("FTP_HOST") or None)
+    ap.add_argument("--user", default=os.environ.get("FTP_USER") or None)
+    ap.add_argument("--port", type=int, default=int(os.environ.get("FTP_PORT") or "21"))
     ap.add_argument("--src", default=str(root / "theme" / "confused"))
-    ap.add_argument("--remote-dir", default=os.environ.get("FTP_DIR", "/htdocs/wp-content/themes/confused"))
-    ap.add_argument("--tls", choices=["auto", "on", "off"], default=os.environ.get("FTP_TLS", "auto"))
+    ap.add_argument("--remote-dir", default=os.environ.get("FTP_DIR") or "/htdocs/wp-content/themes/confused")
+    ap.add_argument("--tls", choices=["auto", "on", "off"], default=os.environ.get("FTP_TLS") or "auto")
     ap.add_argument("--exclude", action="append", default=[], help="glob relative to --src, repeatable")
     ap.add_argument("--purge", action="append", default=[], help="remote path (relative to --remote-dir) to delete, repeatable")
     ap.add_argument("--delete", action="store_true", help="remove remote files that an earlier deploy uploaded and that are gone locally")

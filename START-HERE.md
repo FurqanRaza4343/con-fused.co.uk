@@ -1,4 +1,4 @@
-<!-- abdullah fayyaz -->
+<!-- Furqan Raza -->
 # Con-Fused website: shuru kaise karein
 
 1. Zip ko extract karein, maslan `Documents\con-fused-website`.

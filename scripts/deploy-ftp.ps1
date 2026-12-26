@@ -1,4 +1,4 @@
-# abdullah fayyaz
+# Furqan Raza
 # Uploads the theme folder (theme\confused) to a WordPress host over FTP, for example InfinityFree.
 # Run it yourself in a terminal: it asks for the FTP details and password and never saves them.
 #

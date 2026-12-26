@@ -1,7 +1,7 @@
 <?php
 /**
  * Custom post types. Slugs match the live site so URLs do not change.
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 

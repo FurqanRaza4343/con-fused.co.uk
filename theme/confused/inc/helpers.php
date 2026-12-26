@@ -1,7 +1,7 @@
 <?php
 /**
  * Helpers: settings access, tokens, icons, images, breadcrumbs.
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 
@@ -282,6 +282,60 @@ function cf_children($post_id, $limit = -1) {
         'post_type' => 'page', 'post_parent' => $post_id, 'post_status' => 'publish',
         'orderby' => ['menu_order' => 'ASC', 'title' => 'ASC'], 'numberposts' => $limit, 'suppress_filters' => true,
     ]);
+}
+
+
+/**
+ * Related service pages for internal linking (Furqan Raza).
+ * Groups are page paths; every page in a group links to the others in it,
+ * so no service page is left orphaned and clusters cross-link.
+ */
+function cf_related_services($post, $limit = 6) {
+    $groups = [
+        // Commercial cluster (incl. former orphans).
+        ['commercial-work', 'commercial-electricians', 'commercial-electrical-certificate',
+         'commercial-pat-testing', 'commercial-fire-alarm-installation', 'electrical/commercial-electricians'],
+        // Fire & security cluster.
+        ['fire-and-security', 'fire-alarm-installation', 'commercial-fire-alarm-installation',
+         'fire-and-security/fire-protection', 'fire-and-security/emergency-lighting', 'fire-and-security/security'],
+        // Domestic / wiring cluster (incl. former orphans).
+        ['domestic-electrical-services', 'electrical-wiring', 'electrical', 'rewiring',
+         'electrical/electrical-re-wiring', 'electrical/electrical-alterations',
+         'electrical/electrical-wire-replacements', 'electrical/electrical-consumer-units'],
+        // Testing & certificates cluster.
+        ['eicr', 'fixed-wire-testing', 'electrical/fixed-wire-testing',
+         'electrical/landlord-electrical-safety-certificate', 'electrical/electrical-safety-inspections',
+         'pat-testing', 'electrical/pat-testing', 'commercial-pat-testing',
+         'commercial-electrical-certificate', 'epc'],
+        // EV / emergency / general electrical.
+        ['ev-charger-installation', 'electrical/ev-chargers', 'electricians',
+         'electrical/emergency-electrician', 'domestic-electrical-services', 'electrical'],
+    ];
+    $current = strtolower(get_page_uri($post));
+    // Location children relate via their parent service.
+    $parent_id = wp_get_post_parent_id($post);
+    $lookup = $current;
+    if ($parent_id) {
+        $parent_path = strtolower(get_page_uri($parent_id));
+        foreach ($groups as $g) {
+            if (in_array($parent_path, $g, true)) { $lookup = $parent_path; break; }
+        }
+    }
+    $paths = [];
+    foreach ($groups as $g) {
+        if (in_array($lookup, $g, true)) {
+            foreach ($g as $path) {
+                if ($path !== $current && $path !== $lookup) { $paths[$path] = true; }
+            }
+        }
+    }
+    $out = [];
+    foreach (array_keys($paths) as $path) {
+        $page = get_page_by_path($path);
+        if ($page && $page->post_status === 'publish') { $out[] = $page; }
+        if (count($out) >= $limit) { break; }
+    }
+    return $out;
 }
 
 /** Pre-select the enquiry form's service from the page address. */

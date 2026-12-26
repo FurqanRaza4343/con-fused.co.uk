@@ -1,7 +1,7 @@
 <?php
 /**
  * Con-Fused theme bootstrap.
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 

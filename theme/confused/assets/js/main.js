@@ -183,6 +183,8 @@
     });
   })();
 
+  /* reviews slider arrows */
+  $$('[data-rv-prev],[data-rv-next]').forEach(function(b){b.addEventListener('click',function(){var f=$('[data-reviews]');if(f){f.scrollBy({left:(b.hasAttribute('data-rv-next')?1:-1)*Math.max(320,f.clientWidth*0.8),behavior:reduce?'auto':'smooth'});}});});
   /* ---------- customer reviews widget: loaded only when scrolled near ---------- */
   (function () {
     var rv = $('[data-reviews]');

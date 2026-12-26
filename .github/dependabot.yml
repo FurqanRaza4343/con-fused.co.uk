@@ -1,4 +1,4 @@
-# abdullah fayyaz
+# Furqan Raza
 # Keeps the GitHub Actions used by .github/workflows/ci-cd.yml up to date (a pull request when a new major version appears).
 version: 2
 updates:

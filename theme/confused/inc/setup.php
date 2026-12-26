@@ -1,7 +1,7 @@
 <?php
 /**
  * Theme setup, assets, head clean-up.
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 
@@ -48,7 +48,7 @@ add_action('wp_enqueue_scripts', function () {
 }, 20);
 
 add_action('wp_head', function () {
-    echo '<meta name="author" content="abdullah fayyaz">' . "\n";
+    echo '<meta name="author" content="Furqan Raza">' . "\n";
     echo '<meta name="theme-color" content="#182234">' . "\n";
     echo '<link rel="preload" href="' . esc_url(CF_URI . '/assets/fonts/archivo-wdth.woff2') . '" as="font" type="font/woff2" crossorigin>' . "\n";
     echo '<link rel="preload" href="' . esc_url(CF_URI . '/assets/fonts/source-sans-3.woff2') . '" as="font" type="font/woff2" crossorigin>' . "\n";

@@ -1,7 +1,7 @@
 <?php
 /**
  * Fallback template and blog index (Advice).
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 get_header();

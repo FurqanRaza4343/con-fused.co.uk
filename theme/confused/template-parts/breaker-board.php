@@ -1,7 +1,7 @@
 <?php
 /**
  * "Flip a switch" service picker. Text comes from Con-Fused > Settings and each page's short summary.
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 

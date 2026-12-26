@@ -1,7 +1,7 @@
 <?php
 /**
  * Inner-page hero. Vars: eyebrow, title, lead, image_id, show_cta (bool), facts (bool)
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 $image_id = $image_id ?? 0;

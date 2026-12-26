@@ -2,7 +2,7 @@
 /**
  * Template Name: Areas covered
  * Lists every town (Locations) and the services offered in each service area.
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 get_header();

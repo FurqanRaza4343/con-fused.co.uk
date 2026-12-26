@@ -1,7 +1,7 @@
 <?php
 /**
  * Sticky quote card used beside page content. Vars: $preset (service label, optional)
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 ?>

@@ -108,3 +108,10 @@ add_action('wp_footer', function () {
     ];
     echo '<script>window.cfConfig=' . wp_json_encode($cfg) . ';</script>' . "\n";
 }, 5);
+
+/** GoHighLevel chat widget (chatbot) embed, only when an ID is set. */
+add_action('wp_footer', function () {
+    $wid = trim((string) cf_opt('ghl_chat_widget_id'));
+    if ($wid === '' || is_admin()) { return; }
+    echo '<script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="' . esc_attr($wid) . '"></script>' . "\n";
+}, 20);

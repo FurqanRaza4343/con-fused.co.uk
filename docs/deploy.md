@@ -1,4 +1,4 @@
-<!-- abdullah fayyaz -->
+<!-- Furqan Raza -->
 # Con-Fused theme: staging se launch tak
 
 Theme: `theme/confused/` (zip: `python scripts/package_theme.py` -> `dist/confused-theme.zip`).

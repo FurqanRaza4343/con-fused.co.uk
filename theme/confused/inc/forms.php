@@ -126,11 +126,12 @@ function cf_handle_enquiry() {
             'first_name' => $parts[0], 'last_name' => $parts[1] ?? '', 'name' => $d['name'],
             'phone' => $d['phone'], 'email' => $d['email'], 'service' => $d['service'],
             'property_type' => $d['property'], 'message' => $d['message'], 'source_page' => $d['page'],
-            'source' => 'con-fused.co.uk website',
+            'source' => 'con-fused.co.uk website', 'tags' => ['website-enquiry'], 'form_name' => 'Website enquiry form',
         ];
         $res = wp_remote_post($hook, ['timeout' => 8, 'headers' => ['Content-Type' => 'application/json'], 'body' => wp_json_encode($payload)]);
+        if (is_wp_error($res) || (int) wp_remote_retrieve_response_code($res) >= 300) { $res = wp_remote_post($hook, ['timeout' => 8, 'headers' => ['Content-Type' => 'application/json'], 'body' => wp_json_encode($payload)]); } // one retry so the GHL trigger is not lost
         $ok = !is_wp_error($res) && (int) wp_remote_retrieve_response_code($res) < 300;
-        if ($eid && !is_wp_error($eid)) { update_post_meta($eid, '_cf_crm_status', $ok ? 'sent' : 'failed'); }
+        if ($eid && !is_wp_error($eid)) { update_post_meta($eid, '_cf_crm_status', $ok ? 'sent' : 'failed'); update_post_meta($eid, '_cf_crm_code', is_wp_error($res) ? $res->get_error_message() : (string) wp_remote_retrieve_response_code($res)); }
     }
 
     $ty = get_page_by_path('thank-you');

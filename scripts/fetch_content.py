@@ -1,4 +1,4 @@
-# abdullah fayyaz
+# Furqan Raza
 """Save text and images of every page listed in the live site's sitemap into content/. Read-only, stdlib only."""
 import re, time, pathlib, urllib.request
 from html.parser import HTMLParser
@@ -88,7 +88,7 @@ def main():
         except Exception as e:
             print("FAILED", url, e); continue
         slug = urlparse(url).path.strip("/").replace("/", "__") or "home"
-        body = ["<!-- abdullah fayyaz -->", "URL: " + url, *p.meta, "", *p.lines, "", "## Images"]
+        body = ["<!-- Furqan Raza -->", "URL: " + url, *p.meta, "", *p.lines, "", "## Images"]
         body += [f"- {s} | {alt}" for s, alt in p.images]
         (OUT / f"{slug}.md").write_text("\n".join(body), encoding="utf-8")
         images.update(dict(p.images))

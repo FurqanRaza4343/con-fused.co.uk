@@ -1,4 +1,4 @@
-// abdullah fayyaz
+// Furqan Raza
 // Runs in a second tab. Receives JPEG frames, encodes H.264 with WebCodecs at one or more sizes, hands the bytes back.
 (function () {
   'use strict';

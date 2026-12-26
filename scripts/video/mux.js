@@ -1,4 +1,4 @@
-// abdullah fayyaz
+// Furqan Raza
 // Minimal MP4 (ISO BMFF) muxer for one H.264 track, constant frame rate, no B-frames, no audio.
 // Input: avcC decoder description, array of {data: Buffer, key: boolean}. Output: Buffer with "moov" before "mdat" (fast start).
 'use strict';

@@ -1,4 +1,4 @@
-<!-- abdullah fayyaz -->
+<!-- Furqan Raza -->
 # Walkthrough video
 
 `record.js` films the local preview (home page hero to footer, then the other pages, then a phone view) and writes

@@ -1,7 +1,7 @@
 <?php
 /**
  * Site footer, mobile call bar, cookie banner.
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 $cf_menu = function ($loc, $label) {

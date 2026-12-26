@@ -1,7 +1,7 @@
 <?php
 /**
  * 404 page.
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 get_header();

@@ -1,7 +1,7 @@
 <?php
 /**
  * Home page: breaker-board house hero, accreditation strip, circuit schedule, on-site photos, landlord band, why choose us, steps, projects, reviews, advice, areas, FAQs, quote.
- * abdullah fayyaz
+ * Furqan Raza
  */
 if (!defined('ABSPATH')) { exit; }
 get_header();

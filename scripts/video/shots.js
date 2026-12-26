@@ -1,4 +1,4 @@
-// abdullah fayyaz
+// Furqan Raza
 // QA helper: screenshots of the local site at a desktop or phone size, with several scroll positions per page
 // stitched side by side into one PNG (so one image shows a lot of the page).
 //

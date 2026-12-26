@@ -1,6 +1,6 @@
 {
   "$schema": "https://playground.wordpress.net/blueprint-schema.json",
-  "meta": { "title": "Con-Fused local preview", "author": "abdullah fayyaz", "description": "Activates the Con-Fused theme, imports the starter content and discourages search engines." },
+  "meta": { "title": "Con-Fused local preview", "author": "Furqan Raza", "description": "Activates the Con-Fused theme, imports the starter content and discourages search engines." },
   "landingPage": "/",
   "preferredVersions": { "php": "8.3", "wp": "latest" },
   "features": { "networking": false },

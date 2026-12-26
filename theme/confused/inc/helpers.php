@@ -26,7 +26,7 @@ function cf_defaults() {
         'hotjar_id'    => '',
         'social_facebook'  => '',
         'social_instagram' => '',
-        'social_linkedin'  => '',
+        'social_linkedin'  => '',   
         // Home page
         'home_title'   => 'Electricians for Essex, London and Kent. Day or night.',
         'home_lead'    => 'Domestic and commercial electrical, fire and security work by our own directly employed engineers.',

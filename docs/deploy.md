@@ -14,7 +14,9 @@ Live site ko haath nahi lagana jab tak client explicitly OK na kare. Staging **n
 1. Hosting par subdomain banayein (jaise `staging.con-fused.co.uk`) aur fresh WordPress 6.4+ / PHP 8.1+ install karein.
 2. **Settings > Reading > "Discourage search engines"** tick rakhein (theme is par noindex header + meta lagata hai aur tracking band rakhta hai).
 3. Appearance > Themes > Add New > Upload: `confused-theme.zip` > Activate.
-4. **Con-Fused > Import starter content** dabayein (pages, posts, locations, case studies, images, menus bante hain). Agar dobara chalayen to "Overwrite" tick na karein, warna wp-admin ki edits mit jayengi.
+4. **Con-Fused > Import starter content** > **Start import** dabayein (pages, posts, locations, case studies, images, menus bante hain). Import chhote steps mein chalta hai aur har item ke baad apni jagah save karta hai: agar host beech mein rok de to **Continue import** dabayein, kuch dobara upload nahi hota. Pehle se maujood images ko dobara upload nahi karta (key ya file name se pehchanta hai). Agar dobara chalayen to "Overwrite" tick na karein, warna wp-admin ki edits mit jayengi.
+   - Agar purane (crashed) imports ki wajah se Media Library mein ek hi image ki bohat copies hain: import poora hone ke **baad** isi page par **Remove duplicate images > Check > Delete** chalayein (har image ki ek copy rehti hai, aap ki apni uploads nahi chhuti, aur jo copy kisi page/featured image/logo mein use ho wo kabhi delete nahi hoti).
+   - Import ke baad agar page ka link 404 de to page ek warning dikhata hai: **Settings > Permalinks > Save Changes** dabayein; phir bhi 404 ho to us warning mein diya gaya `.htaccess` block htdocs ke `.htaccess` mein lagayein (multisite par WordPress ye file khud nahi likh sakta).
 5. **Con-Fused > Settings** bharein:
    - Phone (sahi number / call-tracking number), email, address, company number.
    - GoHighLevel webhook URL (client se), "Send enquiries to" email.
@@ -50,5 +52,12 @@ Live site ko haath nahi lagana jab tak client explicitly OK na kare. Staging **n
 ## E. Rollback
 Backup se files + database restore karein, ya purani theme (`im-child` + Elementor) dobara activate karein (jab tak delete na hui ho).
 
-## F. Free plugins (zarurat ke hisaab se)
+## F. Free shared hosting (InfinityFree wagera) par test
+- Free hosts PHP ko ~30 second par rok dete hain, isliye importer 20 second se kam ke steps leta hai aur har image/page ke baad progress save karta hai. Import beech mein ruk jaye to **Continue import**; "server did not answer" aaye to page khud chhote step ke saath dobara koshish karta hai.
+- Theme upload: ab automatic hai, `docs/cicd.md` dekhein (GitHub par push karte hi sirf badli hui files staging par chali jati hain). `scripts\deploy-ftp.ps1` sirf haath se upload ke liye fallback hai.
+- Import ke baad sirf `data/content.json`, `data/media.json` aur `data/media/` ki zarurat khatam hoti hai (starter text + 9 MB images). **`data/redirects.json` ko delete na karein**: theme har request par purane URLs ke 301 us se leta hai. Pipeline ye safai khud karti hai: repo variable `KEEP_IMPORT_DATA` ko `false` kar dein (docs/cicd.md).
+- Multisite install par site admin ke paas `unfiltered_html` nahi hota; importer apne trusted text ke liye kses filter import ke dauran hata kar baad mein wapas laga deta hai.
+- Staging par **Settings > Reading > Discourage search engines** tick rakhein.
+
+## G. Free plugins (zarurat ke hisaab se)
 FluentSMTP (email), Redirection (301 manage), hosting ka cache plugin. Theme ko Elementor, ACF, Rank Math ya paid plugin ki zarurat nahi.

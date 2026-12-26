@@ -1,0 +1,186 @@
+# abdullah fayyaz
+# CI/CD for the Con-Fused WordPress theme.
+#
+#   every push / pull request   checks + php-lint -> wordpress (fresh site + import + crawl)
+#   push to main                ... -> deploy-staging (incremental FTP upload), only when the repo variable DEPLOY_STAGING = true
+#   tag v*                      ... -> release (theme zip attached to a GitHub Release, for the client's real host)
+#   Run workflow (manual)       same as push to main, with the options below
+#
+# One-time setup is written in docs/cicd.md. Passwords live only in GitHub Secrets (FTP_HOST, FTP_USER, FTP_PASS).
+# The client's LIVE site (con-fused.co.uk) is deliberately NOT a target here: it needs your explicit approval each time.
+name: CI/CD
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      deploy:
+        description: Deploy to staging after the checks pass
+        type: boolean
+        default: true
+      full_upload:
+        description: Upload every file again (ignore the manifest on the server)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-cd-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  checks:
+    name: Static checks, build, package
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Project rules and data checks
+        run: python scripts/ci_checks.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Build minified CSS and JS
+        run: bash scripts/build_assets.sh
+      - name: Package theme zip
+        run: python scripts/package_theme.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: confused-theme
+          path: dist/confused-theme.zip
+          retention-days: 30
+
+  php-lint:
+    name: PHP syntax (${{ matrix.php }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ["8.1", "8.3"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          tools: none
+          coverage: none
+      - name: php -l on every theme file
+        run: |
+          status=0
+          while IFS= read -r -d '' f; do
+            php -l "$f" > /dev/null || status=1
+          done < <(find theme/confused -name '*.php' -print0)
+          exit $status
+
+  wordpress:
+    name: Fresh WordPress, import and crawl
+    needs: [checks, php-lint]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Build minified CSS and JS
+        run: bash scripts/build_assets.sh
+      - name: Start WordPress (Playground) and import the starter content
+        run: |
+          npx --yes @wp-playground/cli@3.1.72 start --path "$GITHUB_WORKSPACE/theme/confused" \
+            --blueprint "$GITHUB_WORKSPACE/playground/blueprint.json" --skip-browser --port 9400 > playground.log 2>&1 &
+          for i in $(seq 1 240); do
+            grep -q "Ready!" playground.log && break
+            sleep 5
+          done
+          grep -q "Ready!" playground.log || { echo "::error::WordPress did not start"; tail -60 playground.log; exit 1; }
+          sleep 2
+          LOG=$(ls ~/.wordpress-playground/sites/*/wp-content/cf-import.log | head -1)
+          echo "----- import log"; cat "$LOG"; echo
+          grep -q '^done$' "$LOG" || { echo "::error::importer did not finish"; exit 1; }
+      - name: Crawl every page, every image, menus and redirects
+        run: python scripts/qa_crawl.py --base http://127.0.0.1:9400 --allow /wp-sitemap.xml
+      - name: Keep the server log when something failed
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playground-log
+          path: playground.log
+
+  deploy-staging:
+    name: Deploy to staging over FTP
+    needs: [checks, php-lint, wordpress]
+    if: >-
+      (github.event_name == 'push' && github.ref == 'refs/heads/main' && vars.DEPLOY_STAGING == 'true') ||
+      (github.event_name == 'workflow_dispatch' && inputs.deploy)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    # The FTP secrets live in a GitHub environment that is named FTP_HOST (Settings > Environments).
+    environment: FTP_HOST
+    concurrency:
+      group: deploy-staging
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Build minified CSS and JS
+        run: bash scripts/build_assets.sh
+      - name: Upload changed files
+        env:
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          FTP_PASS: ${{ secrets.FTP_PASS }}
+          FTP_DIR: ${{ vars.FTP_DIR }}
+          FTP_PORT: ${{ vars.FTP_PORT }}
+          KEEP_IMPORT_DATA: ${{ vars.KEEP_IMPORT_DATA }}
+          FULL_UPLOAD: ${{ inputs.full_upload }}
+        run: |
+          if [ -z "$FTP_HOST" ] || [ -z "$FTP_USER" ] || [ -z "$FTP_PASS" ]; then
+            echo "::error::Add the FTP_HOST, FTP_USER and FTP_PASS secrets (docs/cicd.md, step 2)."; exit 1
+          fi
+          ARGS=(--delete)
+          [ -n "$FTP_DIR" ] && ARGS+=(--remote-dir "$FTP_DIR")
+          [ "$FULL_UPLOAD" = "true" ] && ARGS+=(--full)
+          # Once the starter content has been imported, the big import-only files are not needed on the server any more.
+          # data/redirects.json must stay: the theme reads it on every request for the old-URL 301s.
+          if [ "$KEEP_IMPORT_DATA" = "false" ]; then
+            ARGS+=(--exclude "data/content.json" --exclude "data/media.json" --exclude "data/media/*" \
+                   --purge data/content.json --purge data/media.json --purge data/media)
+          fi
+          python scripts/ftp_sync.py "${ARGS[@]}"
+
+  release:
+    name: GitHub Release with the theme zip
+    needs: [checks, php-lint, wordpress]
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: confused-theme
+          path: dist
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: gh release create "$TAG" dist/confused-theme.zip --repo "$GITHUB_REPOSITORY" --title "Con-Fused theme $TAG" --generate-notes

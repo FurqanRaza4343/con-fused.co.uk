@@ -5,11 +5,11 @@
  */
 if (!defined('ABSPATH')) { exit; }
 get_header();
-$blog_id = (int) get_option('page_for_posts');
+$cf_posts_page = (int) get_option('page_for_posts');
 cf_part('page-hero', [
     'eyebrow' => 'Advice',
-    'title'   => $blog_id ? cf_meta($blog_id, 'h1', get_the_title($blog_id)) : 'Advice and news',
-    'lead'    => $blog_id ? cf_meta($blog_id, 'lead') : '',
+    'title'   => $cf_posts_page ? cf_meta($cf_posts_page, 'h1', get_the_title($cf_posts_page)) : 'Advice and news',
+    'lead'    => $cf_posts_page ? cf_meta($cf_posts_page, 'lead') : '',
 ]);
 ?>
 <section class="pad">

@@ -22,13 +22,13 @@ while (have_posts()) : the_post();
         </div>
     </section>
     <?php
-    $more = get_posts(['post_type' => 'case_study', 'numberposts' => 3, 'post__not_in' => [$id], 'orderby' => 'rand']);
-    if ($more) : ?>
+    $cf_more_cases = get_posts(['post_type' => 'case_study', 'numberposts' => 3, 'post__not_in' => [$id], 'orderby' => 'rand']);
+    if ($cf_more_cases) : ?>
         <section class="pad alt" aria-labelledby="more-h">
             <div class="wrap">
                 <h2 id="more-h">More recent work</h2>
                 <div class="cards">
-                    <?php foreach ($more as $r) { cf_part('card', ['card_post' => $r, 'kicker' => cf_meta($r->ID, 'place'), 'cta' => 'See the project']); } ?>
+                    <?php foreach ($cf_more_cases as $r) { cf_part('card', ['card_post' => $r, 'kicker' => cf_meta($r->ID, 'place'), 'cta' => 'See the project']); } ?>
                 </div>
             </div>
         </section>

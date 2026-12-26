@@ -4,7 +4,7 @@
  * abdullah fayyaz
  */
 if (!defined('ABSPATH')) { exit; }
-$menu = function ($loc, $label) {
+$cf_menu = function ($loc, $label) {
     if (!has_nav_menu($loc)) { return; }
     echo '<nav class="foot-col" aria-label="' . esc_attr($label) . '"><h2 class="foot-h">' . esc_html($label) . '</h2>';
     wp_nav_menu(['theme_location' => $loc, 'container' => false, 'menu_class' => 'foot-list', 'depth' => 1, 'fallback_cb' => false]);
@@ -32,7 +32,7 @@ $menu = function ($loc, $label) {
             }
             ?>
         </div>
-        <?php $menu('footer_services', 'Services'); $menu('footer_areas', 'Areas'); $menu('footer_company', 'Company'); ?>
+        <?php $cf_menu('footer_services', 'Services'); $cf_menu('footer_areas', 'Areas'); $cf_menu('footer_company', 'Company'); ?>
     </div>
     <?php $tp = trim((string) cf_opt('trustpilot_url')); $num = trim((string) cf_opt('niceic_number')); ?>
     <div class="wrap foot-accred">

@@ -1,4 +1,4 @@
-# abdullah fayyaz
+# Furqan Raza
 """Editorial data for scripts/build_content.py: curated media, page metadata, copy rules.
 
 Kept separate so the engine stays readable. Nothing here is executed against the network.

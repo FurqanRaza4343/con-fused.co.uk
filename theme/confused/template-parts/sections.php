@@ -215,12 +215,12 @@ switch ($section ?? '') {
                     <?php endif; ?>
                 </div>
                 <?php if ($src !== '') : ?>
-                    <div class="reviews-frame" data-reviews data-src="<?php echo esc_url($src); ?>" data-script="<?php echo esc_url($js); ?>">
+                    <div class="reviews-slider"><button type="button" class="rv-nav rv-prev" data-rv-prev aria-label="Previous reviews">&#8249;</button><div class="reviews-frame" data-reviews data-src="<?php echo esc_url($src); ?>" data-script="<?php echo esc_url($js); ?>">
                         <div class="reviews-skel" aria-hidden="true">
                             <?php for ($i = 0; $i < 3; $i++) : ?><div class="rv-card"><i class="sk sk-line w40"></i><i class="sk sk-line"></i><i class="sk sk-line"></i><i class="sk sk-line w70"></i><span class="rv-who"><i class="sk sk-dot"></i><i class="sk sk-line w40"></i></span></div><?php endfor; ?>
                         </div>
                         <noscript><p class="muted"><a href="<?php echo esc_url($src); ?>" rel="noopener">Open our customer reviews</a> (they are shown by a third-party service).</p></noscript>
-                    </div>
+                    </div><button type="button" class="rv-nav rv-next" data-rv-next aria-label="Next reviews">&#8250;</button></div>
                 <?php endif; ?>
             </div>
         </section>

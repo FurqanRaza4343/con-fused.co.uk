@@ -19,7 +19,8 @@ function cf_defaults() {
         'areas_text'   => 'Essex, London and Kent',
         // Integrations
         'notify_email' => 'info@con-fused.co.uk',
-        'ghl_webhook'  => '',
+        'ghl_webhook'  => 'https://services.leadconnectorhq.com/hooks/xntLsWHUAXQnrEIFsX7B/webhook-trigger/c6e0169f-0472-4b3c-8b19-adcd50d6be0d',
+        'ghl_chat_widget_id' => '6a84f3efaf859fb1da7d9f52',
         'booking_url'  => '',
         'gtm_id'       => '',
         'fb_pixel'     => '',

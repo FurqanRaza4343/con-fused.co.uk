@@ -58,6 +58,7 @@ function cf_settings_schema() {
         'integrations' => ['Forms and tracking', 'Leave blank to switch a feature off. Tracking scripts only load after a visitor accepts cookies, and never on a staging site (site set to "Discourage search engines").', [
             'notify_email' => ['Send enquiries to', 'email', 'Every enquiry is also saved under Con-Fused > Enquiries.'],
             'ghl_webhook'  => ['GoHighLevel webhook URL', 'url', 'Inbound webhook or LeadConnector form endpoint. Enquiries are sent here as JSON.'],
+            'ghl_chat_widget_id' => ['GoHighLevel chat widget ID', 'text', 'LeadConnector chat widget shown on every page. Empty uses the built-in default; type off to hide the chat widget.'],
             'booking_url'  => ['Booking calendar embed URL', 'url', 'Optional. Shown on the Booking page.'],
             'gtm_id'       => ['Google Tag Manager ID', 'text', 'Like GTM-XXXXXXX'],
             'fb_pixel'     => ['Facebook Pixel ID', 'text', ''],

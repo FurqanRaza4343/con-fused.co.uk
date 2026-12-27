@@ -107,4 +107,8 @@ add_action('wp_footer', function () {
         'hotjar' => trim((string) cf_opt('hotjar_id')),
     ];
     echo '<script>window.cfConfig=' . wp_json_encode($cfg) . ';</script>' . "\n";
+    $chat_id = trim((string) cf_opt('ghl_chat_widget_id'));
+    if ($chat_id !== '' && strtolower($chat_id) !== 'off') {
+        echo '<script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="' . esc_attr($chat_id) . '"></script>' . "\n";
+    }
 }, 5);
